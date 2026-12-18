@@ -26,3 +26,100 @@ La fréquence est améliorée avec un passage aux arrêts toutes les 15 minutes 
 2026-12-16 18:30:31,6bc37a8b-0879-5648-bd00-302ebc6ad72c,True,True,OTHER_CAUSE,2026-12-16 11:39,2026-12-17 11:39,"92-1-V-j27-1,92-2-T-j27-1,92-3-S-j27-1,92-4-T-j27-1,91-5-N-j27-1,92-6-Q-j27-1,92-13-H-j27-1,92-16-E-j27-1,92-17-D-j27-1,92-18-B-j27-1,92-20-C-j27-1,92-21-I-j27-1,92-24-G-j27-1,92-25-E-j27-1,92-31-I-j27-1,92-32-I-j27-1,92-33-G-j27-1,92-35-D-j27-1,92-36-D-j27-1,92-38-E-j27-1,92-41-G-j27-1,92-42-E-j27-1,92-44-F-j27-1,92-45-C-j27-1,92-46-F-j27-1,92-47-D-j27-1,92-48-E-j27-1,92-49-j27-1,92-54-B-j27-1,92-56-A-j27-1,92-58-C-j27-1,92-60-C-j27-1,92-64-F-j27-1,92-68-A-j27-1,92-69-A-j27-1,91-M1-j27-1,91-M2-j27-1","Du fait d’une panne informatique, pas d’information en temps réel disponible pour les tl jusqu’à nouvel avis..","Les lignes 1, 2, 3, 4, 5, 6, 13, 16, 17, 18, 20, 21, 24, 25, 31, 32, 33, 35, 36, 38, 41, 42, 44, 45, 46, 47, 48, 49, 54, 56, 58, 60, 64, 68, 69, M1 et M2 sont concernées."
 2026-12-17 17:52:57,d60e7d5a-76b0-5ae6-b9ec-2d77d36be036,True,True,OTHER_CAUSE,2026-12-16 11:39,,"92-1-V-j27-1,92-2-T-j27-1,92-3-S-j27-1,92-4-T-j27-1,91-5-N-j27-1,92-6-Q-j27-1,92-13-H-j27-1,92-16-E-j27-1,92-17-D-j27-1,92-18-B-j27-1,92-20-C-j27-1,92-21-I-j27-1,92-24-G-j27-1,92-25-E-j27-1,92-31-I-j27-1,92-32-I-j27-1,92-33-G-j27-1,92-35-D-j27-1,92-36-D-j27-1,92-38-E-j27-1,92-41-G-j27-1,92-42-E-j27-1,92-44-F-j27-1,92-45-C-j27-1,92-46-F-j27-1,92-47-D-j27-1,92-48-E-j27-1,92-49-j27-1,92-54-B-j27-1,92-56-A-j27-1,92-58-C-j27-1,92-60-C-j27-1,92-64-F-j27-1,92-68-A-j27-1,92-69-A-j27-1,91-M1-j27-1,91-M2-j27-1","Du fait d'une panne informatique, pas d'information, en temps réel disponible pour les tl, jusqu'à nouvel avis..","Les lignes 1, 2, 3, 4, 5, 6, 13, 16, 17, 18, 20, 21, 24, 25, 31, 32, 33, 35, 36, 38, 41, 42, 44, 45, 46, 47, 48, 49, 54, 56, 58, 60, 64, 68, 69, M1 et M2 sont concernées."
 2026-12-18 12:39:30,b9d5a8f4-5810-5892-b9f4-272226c063f0,True,True,OTHER_CAUSE,2026-12-18 08:38,2026-12-21 12:38,91-5-N-j27-1,"Service restreint entre Lausanne, Flon et Renens VD, gare [tram].","Une perturbation d’exploitation en est la cause. La restriction dure jusqu'au 21.12.2026, 12:40 environ. La ligne 5 est concernée. Les horaires ont été modifiés pour des raisons techniques. Temps d'attente prolongé. Merci de votre compréhension.. | Des retards et des suppressions sont à prévoir."
+2026-12-18 17:56:33,964898cc-ee97-56e3-89dd-8fd8502f07e6,False,False,OTHER_CAUSE,2026-12-19 15:50,2026-12-19 18:00,92-1-V-j27-1,"L’arrêt Lausanne, Blécherette n’est pas desservi.","Une manifestation en est la cause. La restriction s’applique le 19.12.2026 de 15:50 à 18:00. La ligne 1 est concernée. 19 décembre 2026 de 15:50 à 18:00 et de 19:45 à 21:15 environ
+1ère phase
+direction Blécherette : déviée de jardin botanique à Mirabeau
+Arrêts non desservis : Cour – Dapples – Epinettes – Lausanne, gare
+Arrêts dans la déviation : Délices – Croix d’Ouchy – Mont-Fleuri – Closelet
+Direction Maladière et/ou EPFL/Colladon :
+déviée de Georgette à jardin botanique
+Arrêts non desservis : Lausanne, gare – Epinettes – Dapples
+Arrêts dans la déviation : Closelet – Mont-Fleuri – Croix d’Ouchy – Délices."
+2026-12-18 17:56:33,c3ee5ebe-3a90-52c8-99de-718944cb4641,False,False,OTHER_CAUSE,2026-12-19 15:50,2026-12-19 18:00,92-3-S-j27-1,"L’arrêt Le Mont-sur-L., Maillefer n’est pas desservi.","Une manifestation en est la cause. La restriction s’applique le 19.12.2026 de 15:50 à 18:00. La ligne 3 est concernée. 19 décembre 2026 de 15:50 à 18:00 et de 19:45 à 21:15 environ
+Direction Lausanne, gare :
+circule de Maillefer à Motte, puis est déviée via la rue de la Borde et effectue
+son terminus à Riponne-M. Béjart
+Arrêts non desservis : Vieux-Moulin – Casernes – Mont-Blanc –
+Beaulieu-Jomini – St-Roch – Pont Chauderon –
+Cécil – Lausanne, gare
+Arrêts dans la déviation : Vieux-Moulin (lignes ) – Grande-Borde –
+Mémise – Tunnel – Riponne-M. Béjart
+Direction Maillefer :
+Circule de son terminus provisoire Riponne-M. Béjart et est déviée jusqu’àOiseaux, puis reprend son parcours normal dès Casernes
+Arrêts non desservis : Lausanne, gare – Villard – Cécil – Chauderon –St-Roch – Beaulieu-Jomini – Mont-Blanc
+Arrêts dans la déviation : Riponne-M. Béjart (lignes ) – Valentin –Druey-Collège – Oiseaux."
+2026-12-18 17:56:33,52c140a1-5dc8-5053-8736-45366863e465,True,True,OTHER_CAUSE,2026-12-19 15:50,2026-12-19 18:00,92-6-Q-j27-1,"L’arrêt Prilly-Malley, Galicien n’est pas desservi.","Une manifestation en est la cause. La restriction s’applique le 19.12.2026 de 15:50 à 18:00. La ligne 6 est concernée. 19 décembre 2026 de 15:50 à 18:00 et de 19:45 à 21:15 environ
+Déviée entre St-François et Cécil via av Jules-Gonin
+Arrêts non desservis : Bel-Air – Chauderon – Pont Chauderon."
+2026-12-18 17:56:33,2df804c4-061c-5bae-8f53-660cf749d489,False,False,OTHER_CAUSE,2026-12-19 15:00,2026-12-19 18:00,92-20-C-j27-1,"L’arrêt Lausanne, gare n’est pas desservi.","Une manifestation en est la cause. La restriction s’applique le 19.12.2026 de 15:00 à 18:00. La ligne 20 est concernée. 19 décembre 2026 de 15:50 à 18:00 et de 19:45 à 21:15 environ
+Plusieurs phases de déviations prévues en fonction du déplacement du cortège 
+de supporters de Lausanne-Gare à destination du stade de la Tuilière
+Direction Lausanne, gare:
+1ère phase
+Arrêts non desservis : St-Roch – Pont Chauderon – Cécil – Lausanne, 
+gare
+Arrêts dans la déviation : Vinet – Valentin – Riponne-M. Béjart –
+Riponne-M. Béjar
+2ème phase
+Arrêts non desservis : Bois-Gentil – Parc Vélodrome – Stade Olympique– Casernes – Mont-Blanc – Beaulieu-Jomini – StRoch – Chauderon – Cécil – Villard – Lausanne, gare
+Arrêts dans la déviation : Bossons – Grattapaille – Beau-Site – Boisy –Bergières – Presbytère– Beaulieu – BeaulieuJomini – Vinet – Valentin – Riponne-M. Béjart – Riponne-M. Béjart
+3ème phase
+Arrêts non desservis : Bois-Gentil – Parc Vélodrome – Stade Olympique– Casernes – Mont-Blanc 
+Arrêt déplacé : Beaulieu-JominiArrêts dans la déviation : Bossons – Grattapaille – Beau-Site – Boisy –Bergières – Presbytère– Beaulieu."
+2026-12-18 17:56:33,b3189b02-55c0-5e0a-b16a-1400743e052b,False,False,OTHER_CAUSE,2026-12-19 15:50,2026-12-19 18:00,92-21-I-j27-1,"L’arrêt Paudex, Verrière n’est pas desservi.","Une manifestation en est la cause. La restriction s’applique le 19.12.2026 de 15:50 à 18:00. La ligne 21 est concernée. 19 décembre 2026 de 15:50 à 18:00 et de 19:45 à 21:15 environ
+Déviée entre Beaulieu-Jomini et Alpes
+Direction Lausanne, Blécherette:
+Arrêts non desservis : Lausanne, gare – Villard – Cécil – Chauderon –St-RochArrêts dans la déviation : Georgette – St-François – Bel-Air –Riponne-M. Béjart – Valentin – Vinet
+Direction Paudex, Verrière
+Arrêts non desservis : St-Roch – Pont Chauderon – Cécil – Lausanne, gare – Mirabeau
+Arrêts dans la déviation : Vinet – Valentin – Riponne-M. Béjart –Bel-Air – St-François – Georgette."
+2026-12-18 17:56:33,41d01d7f-5d73-5fc8-b6e7-e83fcd2e8434,False,False,OTHER_CAUSE,2026-12-19 15:50,2026-12-19 18:00,92-60-C-j27-1,"L’arrêt Lausanne, gare n’est pas desservi.","Une manifestation en est la cause. La restriction s’applique le 19.12.2026 de 15:50 à 18:00. La ligne 60 est concernée. 19 décembre 2026 de 15:50 à 18:00 et de 19:45 à 21:15 environ
+Direction Riponne-M. Béjart :déviée dès l’arrêt Bellevaux, via la rue de la Borde et effectue son terminus de Riponne-M. Béjart au quai C
+Direction Froideville, Laiterie :Déviée dès l’arrêt Riponne-M. Béjart, via la rue du Valentin et reprend son itinéraire normal dès Bellevaux."
+2026-12-18 17:56:33,ebb48894-2814-58c7-b7c9-2fd1d4c30df2,False,False,OTHER_CAUSE,2026-12-19 19:45,2026-12-19 21:15,92-1-V-j27-1,"L’arrêt Lausanne, Blécherette n’est pas desservi.","Une manifestation en est la cause. La restriction s’applique le 19.12.2026 de 19:45 à 21:15. La ligne 1 est concernée. 19 décembre 2026 de 15:50 à 18:00 et de 19:45 à 21:15 environ 
+déviée entre Blécherette et Valentin dans les 2 sens
+Arrêts non desservis : Bois-Gentil – Parc Vélodrome – Stade Olympique
+– Casernes – Druey – Druey-Collège
+Arrêts dans la déviation : Bossons – Beau-Site – Boisy – Bergières –
+Presbytère – Beaulieu – Beaulieu-Jomini – Vinet."
+2026-12-18 17:56:33,a8b901f7-dda1-5c4c-8d2e-5446061d4dfd,False,False,OTHER_CAUSE,2026-12-19 19:45,2026-12-19 21:15,92-20-C-j27-1,"L’arrêt Lausanne, gare n’est pas desservi.","Une manifestation en est la cause. La restriction s’applique le 19.12.2026 de 19:45 à 21:15. La ligne 20 est concernée. 19 décembre 2026 de 15:50 à 18:00 et de 19:45 à 21:15 environ
+Plusieurs phases de déviations prévues en fonction du déplacement du cortège
+de supporters de Lausanne-Gare à destination du stade de la Tuilière
+Direction Lausanne, gare:
+1ème phase
+Arrêts non desservis : Bois-Gentil – Parc Vélodrome – Stade Olympique– Casernes – Mont-Blanc
+Arrêt déplacé : Beaulieu-JominiArrêts dans la déviation : Bossons – Grattapaille – Beau-Site – Boisy –Bergières – Presbytère– Beaulieu
+2ème phase
+Arrêts non desservis : Bois-Gentil – Parc Vélodrome – Stade Olympique– Casernes – Mont-Blanc – Beaulieu-Jomini – StRoch – Chauderon – Cécil – Villard – Lausanne, gare
+Arrêts dans la déviation : Bossons – Grattapaille – Beau-Site – Boisy –Bergières – Presbytère– Beaulieu – BeaulieuJomini – Vinet – Valentin – Riponne-M. Béjart – Riponne-M. Béjart
+3ère phase
+Arrêts non desservis : St-Roch – Pont Chauderon – Cécil – Lausanne,
+gare
+Arrêts dans la déviation : Vinet – Valentin – Riponne-M. Béjart –
+Riponne-M. Béjar."
+2026-12-18 17:56:33,df57da4b-cf13-5704-b239-91eeb5c89046,False,False,OTHER_CAUSE,2026-12-19 19:45,2026-12-19 21:15,92-21-I-j27-1,"L’arrêt Paudex, Verrière n’est pas desservi.","Une manifestation en est la cause. La restriction s’applique le 19.12.2026 de 19:45 à 21:15. La ligne 21 est concernée. 19 décembre 2026 de 15:50 à 18:00 et de 19:45 à 21:15 environ
+Déviée entre Beaulieu-Jomini et Alpes
+Direction Lausanne, Blécherette:
+Arrêts non desservis : Lausanne, gare – Villard – Cécil – Chauderon –St-RochArrêts dans la déviation : Georgette – St-François – Bel-Air –Riponne-M. Béjart – Valentin – Vinet
+Direction Paudex, Verrière
+Arrêts non desservis : St-Roch – Pont Chauderon – Cécil – Lausanne, gare – Mirabeau
+Arrêts dans la déviation : Vinet – Valentin – Riponne-M. Béjart –Bel-Air – St-François – Georgette."
+2026-12-18 17:56:33,8bd7d3a7-e7bc-5b8f-aba1-a667c1f1bffa,False,False,OTHER_CAUSE,2026-12-19 19:45,2026-12-19 21:15,92-60-C-j27-1,"L’arrêt Lausanne, gare n’est pas desservi.","Une manifestation en est la cause. La restriction s’applique le 19.12.2026 de 19:45 à 21:15. La ligne 60 est concernée. 19 décembre 2026 de 15:50 à 18:00 et de 19:45 à 21:15 environ
+Direction Riponne-M. Béjart :déviée dès l’arrêt Bellevaux, via la rue de la Borde et effectue son terminus de Riponne-M. Béjart au quai C
+Direction Froideville, Laiterie :Déviée dès l’arrêt Riponne-M. Béjart, via la rue du Valentin et reprend son itinéraire normal dès Bellevaux."
+2026-12-18 17:56:33,aecdc7db-1004-5c0f-8412-427163347589,False,False,OTHER_CAUSE,2026-12-19 19:45,2026-12-19 21:45,92-3-S-j27-1,"L’arrêt Le Mont-sur-L., Maillefer n’est pas desservi.","Une manifestation en est la cause. La restriction s’applique le 19.12.2026 de 19:45 à 21:45. La ligne 3 est concernée. 19 décembre 2026 de 15:50 à 18:00 et de 19:45 à 21:15 environ
+Direction Lausanne, gare :
+circule de Maillefer à Motte, puis est déviée via la rue de la Borde et effectue 
+son terminus à Riponne-M. Béjart
+Arrêts non desservis : Vieux-Moulin – Casernes – Mont-Blanc –
+Beaulieu-Jomini – St-Roch – Pont Chauderon –
+Cécil – Lausanne, gare
+Arrêts dans la déviation : Vieux-Moulin (lignes ) – Grande-Borde –
+Mémise – Tunnel – Riponne-M. Béjart
+Direction Maillefer :
+Circule de son terminus provisoire Riponne-M. Béjart et est déviée jusqu’àOiseaux, puis reprend son parcours normal dès Casernes
+Arrêts non desservis : Lausanne, gare – Villard – Cécil – Chauderon –St-Roch – Beaulieu-Jomini – Mont-Blanc
+Arrêts dans la déviation : Riponne-M. Béjart (lignes ) – Valentin –Druey-Collège – Oiseaux."
+2026-12-18 17:56:33,3b29aeaa-2e01-5df4-a485-732db5c80a68,True,True,OTHER_CAUSE,2026-12-19 19:45,2026-12-19 21:45,92-6-Q-j27-1,"L’arrêt Prilly-Malley, Galicien n’est pas desservi.","Une manifestation en est la cause. La restriction s’applique le 19.12.2026 de 19:45 à 21:45. La ligne 6 est concernée. 19 décembre 2026 de 15:50 à 18:00 et de 19:45 à 21:15 environ
+Déviée entre St-François et Cécil via av Jules-Gonin
+Arrêts non desservis : Bel-Air – Chauderon – Pont Chauderon."
