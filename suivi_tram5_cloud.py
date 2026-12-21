@@ -1,5 +1,4 @@
 import os
-import re
 import json
 import datetime as dt
 from zoneinfo import ZoneInfo
@@ -51,18 +50,20 @@ def main():
     now_ch = dt.datetime.now(TZ_CH).strftime("%Y-%m-%d %H:%M:%S")
     nouveaux_tl = []
 
-    mots_horaire = (
-        "13 décembre", "itinéraire modifié", "ne sont plus desservis",
-        "nouveau terminus", "changement d'horaire", "le bus", "der bus"
-    )
+    mots_horaire = ("13 décembre", "changement d'horaire", "nouveau terminus")
 
     for ent in entities:
         alert = ent.get("alert", {})
         informed = alert.get("informedEntity") or alert.get("informed_entity") or []
 
-        # Filtre absolu : agence 151 (TL Lausanne) uniquement
         agencies = [str(ie.get("agencyId") or ie.get("agency_id") or "") for ie in informed]
-        if not any(a == "151" or a.endswith(":151") for a in agencies):
+        routes = [str(ie.get("routeId") or ie.get("route_id") or "") for ie in informed if (ie.get("routeId") or ie.get("route_id"))]
+
+        # 1. On vérifie la ligne 5 TL (91-5-N-...) AVANT de filtrer sur l'agence
+        has_route_t5 = any(rt.upper().startswith("91-5-N-") for rt in routes)
+        is_agency_tl = any(a == "151" or a.endswith(":151") for a in agencies)
+
+        if not (is_agency_tl or has_route_t5):
             continue
 
         titre_fr = get_fr(alert, "headerText", "header_text")
@@ -72,16 +73,15 @@ def main():
         if key in seen:
             continue
 
-        routes = [str(ie.get("routeId") or ie.get("route_id") or "") for ie in informed if (ie.get("routeId") or ie.get("route_id"))]
-        cause = alert.get("cause", "")
+        cause = str(alert.get("cause", "")).upper()
         debut_ch, fin_ch = parse_active_period(alert)
 
-        blob_fr = f"{' '.join(routes)} {titre_fr} {detail_fr}".lower()
+        blob_fr = f"{titre_fr} {detail_fr}".lower()
 
-        is_tram5 = (
-            any(re.match(r"^(91|92)-(5|t1)-", rt, re.IGNORECASE) for rt in routes)
-            or any(k in blob_fr for k in ("ligne 5", "tram 5", "tramway 5", "galicien", "sébeillon", "port-franc", "perrelet"))
-        )
+        # 2. Identification STRICTE du Tram 5 TL (évite les autres villes)
+        is_tram5 = has_route_t5
+
+        # 3. Exclusion uniquement des travaux et changements d'horaire permanents
         is_planifie = (
             cause == "CONSTRUCTION"
             or any(k in blob_fr for k in mots_horaire)
