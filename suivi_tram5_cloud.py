@@ -8,6 +8,8 @@ import pandas as pd
 API_TOKEN = os.environ["OPENTRANSPORT_API_TOKEN"]
 URL_API = "https://api.opentransportdata.swiss/la/gtfs-sa?format=json"
 
+NTFY_TOPIC = "suivi_tram5_x92k4"
+
 ARCHIVE_JSONL = "data/tl_lausanne_alerts.jsonl"
 ARCHIVE_CSV = "data/tl_lausanne_alerts.csv"
 TRAM5_CSV = "data/tram5_incidents.csv"
@@ -34,6 +36,26 @@ def parse_active_period(alert):
     debut = dt.datetime.fromtimestamp(int(start_ts), tz=TZ_CH).strftime("%Y-%m-%d %H:%M") if start_ts else ""
     fin = dt.datetime.fromtimestamp(int(end_ts), tz=TZ_CH).strftime("%Y-%m-%d %H:%M") if end_ts else ""
     return debut, fin
+
+def envoyer_alerte_ntfy(rec):
+    if not NTFY_TOPIC:
+        return
+    msg = (
+        f"Cause : {rec['cause']}\n"
+        f"Période : {rec['debut_perturbation']} -> {rec['fin_perturbation'] or 'Indéterminée'}\n"
+        f"{rec['titre_fr']}\n"
+        f"{rec['detail_fr']}"
+    )
+    requests.post(
+        f"https://ntfy.sh/{NTFY_TOPIC}",
+        data=msg.encode("utf-8"),
+        headers={
+            "Title": f"Incident Tram 5 ({rec['cause']})",
+            "Priority": "high",
+            "Tags": "tram,warning",
+        },
+        timeout=10,
+    )
 
 def main():
     seen = set()
@@ -75,13 +97,10 @@ def main():
 
         cause = str(alert.get("cause", "")).upper()
         debut_ch, fin_ch = parse_active_period(alert)
-
         blob_fr = f"{titre_fr} {detail_fr}".lower()
 
-        # 2. Identification STRICTE du Tram 5 TL (évite les autres villes)
+        # 2. Identification stricte du Tram 5 TL
         is_tram5 = has_route_t5
-
-        # 3. Exclusion uniquement des travaux et changements d'horaire permanents
         is_planifie = (
             cause == "CONSTRUCTION"
             or any(k in blob_fr for k in mots_horaire)
@@ -101,6 +120,13 @@ def main():
         }
         nouveaux_tl.append(rec)
         seen.add(key)
+
+        # Notification instantanée sur ton téléphone si c'est un incident imprévu Tram 5
+        if rec["is_incident_tram5"]:
+            try:
+                envoyer_alerte_ntfy(rec)
+            except Exception as e:
+                print(f"Erreur envoi ntfy : {e}")
 
     if nouveaux_tl:
         with open(ARCHIVE_JSONL, "a", encoding="utf-8") as f:
