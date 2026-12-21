@@ -40,22 +40,27 @@ def parse_active_period(alert):
 def envoyer_alerte_ntfy(rec):
     if not NTFY_TOPIC:
         return
-    msg = (
-        f"Cause : {rec['cause']}\n"
-        f"Période : {rec['debut_perturbation']} -> {rec['fin_perturbation'] or 'Indéterminée'}\n"
-        f"{rec['titre_fr']}\n"
-        f"{rec['detail_fr']}"
-    )
-    requests.post(
-        f"https://ntfy.sh/{NTFY_TOPIC}",
-        data=msg.encode("utf-8"),
-        headers={
-            "Title": f"Incident Tram 5 ({rec['cause']})",
-            "Priority": "high",
-            "Tags": "tram,warning",
-        },
-        timeout=10,
-    )
+
+    # Titre en gras (le titre officiel TL, sinon un titre par défaut)
+    titre_notif = rec["titre_fr"] or f"Incident Tram 5 ({rec['cause']})"
+
+    # Corps du message (le détail s'il existe, puis la cause et la période)
+    lignes = []
+    if rec.get("detail_fr"):
+        lignes.append(rec["detail_fr"])
+    lignes.append(f"Cause : {rec['cause']}")
+    lignes.append(f"Période : {rec['debut_perturbation']} -> {rec['fin_perturbation'] or 'Indéterminée'}")
+    msg = "\n".join(lignes)
+
+    # Envoi en JSON (gère parfaitement les accents et les apostrophes)
+    payload = {
+        "topic": NTFY_TOPIC,
+        "title": titre_notif,
+        "message": msg,
+        "priority": 4,
+        "tags": ["tram", "warning"],
+    }
+    requests.post("https://ntfy.sh", json=payload, timeout=10)
 
 def main():
     seen = set()
@@ -81,7 +86,6 @@ def main():
         agencies = [str(ie.get("agencyId") or ie.get("agency_id") or "") for ie in informed]
         routes = [str(ie.get("routeId") or ie.get("route_id") or "") for ie in informed if (ie.get("routeId") or ie.get("route_id"))]
 
-        # 1. On vérifie la ligne 5 TL (91-5-N-...) AVANT de filtrer sur l'agence
         has_route_t5 = any(rt.upper().startswith("91-5-N-") for rt in routes)
         is_agency_tl = any(a == "151" or a.endswith(":151") for a in agencies)
 
@@ -99,7 +103,6 @@ def main():
         debut_ch, fin_ch = parse_active_period(alert)
         blob_fr = f"{titre_fr} {detail_fr}".lower()
 
-        # 2. Identification stricte du Tram 5 TL
         is_tram5 = has_route_t5
         is_planifie = (
             cause == "CONSTRUCTION"
@@ -121,7 +124,6 @@ def main():
         nouveaux_tl.append(rec)
         seen.add(key)
 
-        # Notification instantanée sur ton téléphone si c'est un incident imprévu Tram 5
         if rec["is_incident_tram5"]:
             try:
                 envoyer_alerte_ntfy(rec)
